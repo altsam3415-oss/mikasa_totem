@@ -1,0 +1,28 @@
+{
+ "schemaVersion": 1,
+ "id": "mikasa_totem",
+ "version": "${version}",
+ "name": "Mikasa Totem",
+ "description": "Living animated Mikasa figurine totem. Made by WSam.",
+ "authors": [
+  "WSam"
+ ],
+ "license": "All-Rights-Reserved",
+ "icon": "assets/mikasa_totem/icon.png",
+ "environment": "*",
+ "entrypoints": {
+  "main": [
+   "net.wsam.mikasa.MikasaMod"
+  ],
+  "client": [
+   "net.wsam.mikasa.MikasaClient"
+  ]
+ },
+ "depends": {
+  "fabricloader": ">=0.19.5",
+  "minecraft": "26.3",
+  "java": ">=25",
+  "fabric-api": "*",
+  "geckolib": ">=5.5.7"
+ }
+}
