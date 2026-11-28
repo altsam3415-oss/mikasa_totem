@@ -4,10 +4,10 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
-import software.bernie.geckolib.animatable.GeoItem;
-import software.bernie.geckolib.animatable.manager.AnimatableManager;           // VERIFY package in GeckoLib 5
-import software.bernie.geckolib.animation.*;                                    // VERIFY
-import software.bernie.geckolib.util.GeckoLibUtil;
+import com.geckolib.animatable.GeoItem;
+import com.geckolib.animatable.manager.AnimatableManager;           // VERIFY package in GeckoLib 5
+import com.geckolib.animation.*;                                    // VERIFY
+import com.geckolib.util.GeckoLibUtil;
 import java.util.function.Consumer;
 
 public class MikasaTotemItem extends Item implements GeoItem {
@@ -41,7 +41,7 @@ public class MikasaTotemItem extends Item implements GeoItem {
     @Override public void createGeoRenderer(Consumer<GeoRenderProvider> consumer) {
         consumer.accept(new GeoRenderProvider() {
             private MikasaItemRenderer renderer;
-            @Override public software.bernie.geckolib.renderer.GeoItemRenderer<?> getGeoItemRenderer() {
+            @Override public com.geckolib.renderer.GeoItemRenderer<?> getGeoItemRenderer() {
                 if (renderer == null) renderer = new MikasaItemRenderer(); return renderer; }
         });
     }

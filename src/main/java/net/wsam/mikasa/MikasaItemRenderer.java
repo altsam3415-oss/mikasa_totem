@@ -1,7 +1,7 @@
 package net.wsam.mikasa;
 
-import software.bernie.geckolib.model.DefaultedItemGeoModel;
-import software.bernie.geckolib.renderer.GeoItemRenderer;
+import com.geckolib.model.DefaultedItemGeoModel;
+import com.geckolib.renderer.GeoItemRenderer;
 import net.minecraft.resources.Identifier;
 
 /** Binds models/item/mikasa_totem.geo.json, animations/item/mikasa_totem.animation.json, textures/item/mikasa_totem.png */
